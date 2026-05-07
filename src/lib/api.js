@@ -7,7 +7,6 @@ export async function apiFetch(path, options = {}) {
 
   const headers = {
     'Content-Type': 'application/json',
-    'X-API-Version': '1',
     ...(accessToken ? { Authorization: `Bearer ${accessToken}` } : {}),
     ...options.headers,
   };
